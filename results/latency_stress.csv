@@ -1,0 +1,17 @@
+场景,过渡策略,延迟步数k,加权回报,高优覆盖率(%),平均碰撞,约束违反率(%)
+dynamic_fault,hold_old,0,81.63,97.5,0.10,9.9
+dynamic_fault,hold_old,5,88.32,97.5,0.05,19.3
+dynamic_fault,hold_old,10,94.22,97.5,0.05,27.3
+dynamic_fault,hold_old,15,99.67,97.5,0.05,35.6
+dynamic_fault,safe_hold,0,81.63,97.5,0.10,9.9
+dynamic_fault,safe_hold,5,79.73,97.5,0.10,19.9
+dynamic_fault,safe_hold,10,85.05,97.5,0.05,25.9
+dynamic_fault,safe_hold,15,84.69,95.0,0.10,32.1
+dynamic_reprioritize,hold_old,0,87.77,75.0,0.05,19.1
+dynamic_reprioritize,hold_old,5,99.96,85.0,0.15,33.3
+dynamic_reprioritize,hold_old,10,116.03,82.5,0.10,48.3
+dynamic_reprioritize,hold_old,15,131.28,77.5,0.10,58.9
+dynamic_reprioritize,safe_hold,0,87.77,75.0,0.05,19.1
+dynamic_reprioritize,safe_hold,5,91.46,82.5,0.20,29.7
+dynamic_reprioritize,safe_hold,10,99.72,82.5,0.15,42.9
+dynamic_reprioritize,safe_hold,15,106.65,70.0,0.10,51.9
